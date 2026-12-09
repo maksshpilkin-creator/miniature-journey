@@ -1,0 +1,10 @@
+<main id="content">
+  {{intro}}
+  <section class="section panel-area grid-lines" data-gallery><div class="container">
+    <div class="filter"><label for="gallery-filter">Услуга</label><select id="gallery-filter"><option value="">All</option>{{galleryOptions}}</select></div>
+    <p class="empty-gallery" data-gallery-empty hidden>В этой категории пока нет фотографий. Выберите другую услугу или посмотрите все фото.</p>
+    <p class="sr-only" data-gallery-count aria-live="polite"></p>
+    {{cards}}
+  </div></section>
+  {{section:final-cta}}
+</main>

@@ -1,0 +1,22 @@
+<header class="site-header" data-header-bar>
+  <div class="header-row container">
+    <a class="wordmark" href="/" aria-label="Detailing Depo, главная">{{business.brand}}</a>
+    <div class="header-actions">
+      {{include:contact-phone}}
+      <button class="menu-button" data-menu-button aria-expanded="false" aria-controls="site-menu" aria-label="Открыть меню">
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+        <span class="menu-label">Меню</span>
+      </button>
+    </div>
+  </div>
+  <div class="menu-overlay" id="site-menu" data-menu hidden>
+    <div class="container menu-layout">
+      <nav aria-label="Основное меню">{{include:nav-links}}</nav>
+      <div class="menu-contact">
+        <p>Санкт-Петербург<br>{{business.address}}</p>
+        {{include:contact-phone}}
+        {{bookButton}}
+      </div>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,17 @@
+<section class="section panel-area compare-section grid-lines"><div class="container">
+  <div class="compare-words" aria-hidden="true"><span data-slide-text data-repeat>РАКУРС</span><span data-slide-text data-repeat>ДЕТАЛЬ</span></div>
+  {{compareHeader}}
+  <div class="compare" data-compare aria-label="Разные ракурсы автомобиля">
+    <div class="compare-stage" data-compare-stage>
+      <div class="compare-media">{{compareSlides}}</div>
+      <input class="compare-input sr-only" type="range" min="0" max="100" value="50" aria-label="Положение разделителя">
+      <div class="compare-divider" data-compare-handle aria-hidden="true"><span>↔</span></div>
+      <span class="compare-label compare-label--left" aria-hidden="true">Ракурс</span>
+      <span class="compare-label compare-label--right" aria-hidden="true">Деталь</span>
+      <button class="compare-nav compare-prev" type="button" aria-label="Предыдущий ракурс" data-slide-step="-1"><span aria-hidden="true">‹</span></button>
+      <button class="compare-nav compare-next" type="button" aria-label="Следующий ракурс" data-slide-step="1"><span aria-hidden="true">›</span></button>
+      <div class="compare-dots" role="group" aria-label="Выбрать кадр" data-cursor="native">{{compareDots}}</div>
+      <span class="sr-only" data-compare-status aria-live="polite"></span>
+    </div>
+  </div>
+</div></section>

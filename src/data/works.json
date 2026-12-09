@@ -1,0 +1,62 @@
+{
+  "siniy-vnedorozhnik": {
+    "name": "Синий внедорожник в студии",
+    "vehicle": "Внедорожник",
+    "photos": [
+      4,
+      22,
+      3
+    ],
+    "service": "deteyling-moyka",
+    "description": "Общий вид автомобиля и детали из галереи студии."
+  },
+  "rabota-s-plenkoy": {
+    "name": "Работа с плёнкой",
+    "vehicle": "Кузов автомобиля",
+    "photos": [
+      20
+    ],
+    "service": "zaschitnaya-okleyka-mini",
+    "description": "Крупный план процесса из галереи студии."
+  },
+  "belyy-mercedes": {
+    "name": "Белый Mercedes-Benz",
+    "vehicle": "Mercedes-Benz",
+    "photos": [
+      30,
+      29,
+      28
+    ],
+    "service": null,
+    "description": "Белый Mercedes-Benz в боксе и крупный план передней части автомобиля."
+  },
+  "v-bokse": {
+    "name": "Детейлинг в боксе",
+    "vehicle": "Автомобиль в студии",
+    "photos": [
+      21
+    ],
+    "service": "polirovka-keramika",
+    "description": "Кадр процесса из галереи студии."
+  },
+  "detali-salona": {
+    "name": "Детали салона",
+    "vehicle": "Интерьер автомобиля",
+    "photos": [
+      23
+    ],
+    "service": null,
+    "description": "Общий ракурс интерьера и отделки автомобиля."
+  },
+  "avtomobili-v-studii": {
+    "name": "Автомобили в студии",
+    "vehicle": "Студия",
+    "photos": [
+      16,
+      6,
+      7
+    ],
+    "service": null,
+    "description": "Фотографии автомобилей и рабочих зон из галереи студии."
+  }
+}

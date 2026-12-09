@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/depo/studio-logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="/styles/fonts.css">
+  <link rel="stylesheet" href="/styles/site.css">
+  <script type="module" src="/site.js"></script>
+</head>
+<body data-page="{{page}}">
+  <a class="skip-link" href="#content">К содержанию</a>
+  <div class="preloader" data-preloader aria-hidden="true" hidden>
+    <span class="preloader-mark"></span>
+    <strong>{{business.brand}}</strong>
+    <div class="preloader-track"><i></i></div>
+  </div>
+  {{include:header}}
+  {{content}}
+  {{include:footer}}
+  {{include:mobile-actions}}
+  <div class="site-cursor" data-site-cursor aria-hidden="true"><span></span></div>
+</body>
+</html>

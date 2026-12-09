@@ -1,0 +1,25 @@
+<main id="content">
+  {{intro}}
+  <section class="section panel-area grid-lines">
+    <div class="container booking-stage"><div class="booking-center" data-reveal>
+      <p class="section-tag">Связь со студией</p><h2>Запишитесь удобным способом</h2>
+      <p>К сообщению можно приложить фотографии машины.</p><div class="contact-buttons">{{contactLinks}}</div>
+    </div></div>
+  </section>
+  <section class="section panel-area grid-lines"><div class="container">
+    <div class="section-heading"><p class="section-tag" data-reveal><b>.02</b> Как записаться</p><h2 data-letters>Три шага до визита</h2></div>
+    {{bookSteps}}<p class="under-steps">Студия находится на Боровой улице, 55, корпус 2. Запись по предварительной договорённости.</p>
+  </div></section>
+  <section class="section grid-lines"><div class="container split-section">
+    <div class="section-heading quote-copy"><p class="section-tag" data-reveal><b>.03</b> Стоимость</p><h2 data-letters>Запросить расчёт</h2>
+      <p data-reveal>Пришлите марку, модель, год выпуска и фотографии кузова. Уточним стоимость и предложим время визита.</p>
+      {{include:contact-phone}}
+    </div>
+    <div class="contact-panel" data-reveal><div class="contact-buttons">{{contactLinks}}</div></div>
+  </div></section>
+  {{gifts}}
+  <section class="section panel-area grid-lines"><div class="container">
+    <div class="section-heading"><p class="section-tag" data-reveal><b>.05</b> Подготовка</p><h2 data-letters>Перед визитом</h2></div>
+    {{visitSteps}}
+  </div></section>
+</main>

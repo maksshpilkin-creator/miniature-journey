@@ -1,0 +1,22 @@
+<main id="content">
+  <section class="service-hero hero-photo grid-lines">
+    {{serviceImage}}
+    <div class="container service-hero-inner">
+      <p class="section-tag" data-reveal><b>.01</b> Услуга</p>
+      <h1 data-letters>{{item.name}}</h1>
+      <p data-reveal>{{item.description}}</p>
+      <div class="actions" data-reveal>{{bookButton}}{{include:contact-phone}}</div>
+      <strong class="service-hero-price" data-reveal>{{servicePrice}}</strong>
+    </div>
+  </section>
+  <section class="section panel-area grid-lines"><div class="container split-section service-copy">
+    <div><p class="section-tag" data-reveal><b>.02</b> Об услуге</p><h2 data-letters>Об услуге</h2><p data-reveal>{{item.about}}</p></div>
+    <div class="included-panel" data-reveal><h3>Что входит</h3>{{included}}</div>
+  </div></section>
+  {{detailPrice}}
+  <section class="section grid-lines"><div class="container split-section">
+    <div class="section-heading"><p class="section-tag" data-reveal><b>.04</b> Вопросы</p><h2 data-letters>Частые вопросы</h2></div>
+    {{serviceFaq}}
+  </div></section>
+  {{section:final-cta}}
+</main>

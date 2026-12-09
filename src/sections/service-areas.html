@@ -1,0 +1,21 @@
+<section class="section panel-area grid-lines"><div class="container">
+  <div class="section-heading"><p class="section-tag" data-reveal><b>.04</b> Студия</p><h2 data-letters>Встретимся на Боровой</h2></div>
+  <div class="studio-layout" data-studio-switch>
+    <div class="card-photo studio-photo" data-reveal>
+      <img src="/assets/depo/studio-06.webp" alt="Рабочая зона Detailing Depo" loading="lazy" data-studio-panel="studio">
+      <img src="/assets/depo/studio-03.webp" alt="Автомобиль в Detailing Depo" loading="lazy" data-studio-panel="route" hidden>
+    </div>
+    <div class="studio-details">
+      <div class="switch" role="group" aria-label="Студия"><button type="button" data-studio="studio" aria-pressed="true" aria-controls="studio-info">В студии</button><button type="button" data-studio="route" aria-pressed="false" aria-controls="studio-route">Как добраться</button></div>
+      <div id="studio-info" data-studio-panel="studio">
+        <h3>Заезжайте на Боровую.</h3><p>В Детейлинг Депо на Боровой можно записаться на полировку, керамическую защиту, мойку и оклейку.</p>
+        <dl class="facts"><div><dt>Адрес</dt><dd>{{business.address}}</dd></div><div><dt>Контакты</dt><dd>{{include:contact-phone}}</dd></div></dl>{{bookButton}}
+      </div>
+      <div id="studio-route" data-studio-panel="route" hidden>
+        <h3>Найдите нас на карте.</h3><p>Откройте карточку Детейлинг Депо на Яндекс Картах и постройте маршрут до Боровой, 55, корпус 2.</p>
+        <dl class="facts"><div><dt>Город</dt><dd>{{business.city}}</dd></div><div><dt>Адрес</dt><dd>{{business.address}}</dd></div><div><dt>Запись</dt><dd>По предварительной договорённости</dd></div></dl>
+        <a class="button button--primary" href="{{business.maps}}"><span>Построить маршрут</span><span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
