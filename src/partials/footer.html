@@ -6,6 +6,14 @@
       <div><h2>Студия</h2><p>{{business.address}}</p><p>По предварительной записи</p><a href="{{business.maps}}">Маршрут на Яндекс Картах ↗</a></div>
       <div><h2>Связь</h2>{{include:contact-phone}}<a href="{{business.telegram}}">Telegram ↗</a><a href="{{business.whatsapp}}">WhatsApp ↗</a></div>
     </div>
-    <div class="footer-bottom"><span>© 2026 Detailing Depo</span><a href="#content">Наверх ↑</a></div>
+    <div class="footer-bottom">
+      <span>© 2026 Detailing Depo</span>
+      <a class="developer-link" href="https://t.me/devbymax" target="_blank" rel="noopener noreferrer">
+        {{include:developer}}
+        <span class="sr-only"> в Telegram, откроется в новой вкладке</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a href="#content">Наверх ↑</a>
+    </div>
   </div>
 </footer>

@@ -4,6 +4,43 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const phone = matchMedia('(max-width: 809px)');
 const formatter = new Intl.NumberFormat('ru-RU');
 
+function setupDeveloperBadge() {
+  const badge = select('[data-developer-badge]');
+  if (!badge || !('IntersectionObserver' in window)) return;
+  const controls = selectAll('main :is(a[href], button, input, select, textarea, summary, [data-compare-stage]), .site-footer, .mobile-actions');
+  let observer;
+
+  function watchArea() {
+    observer?.disconnect();
+    badge.classList.remove('is-clear');
+    const box = badge.getBoundingClientRect();
+    if (!box.width) return;
+
+    // Narrow the observer viewport to the badge, with space for focus outlines.
+    const root = document.documentElement;
+    const margin = [6 - box.top, box.right + 6 - root.clientWidth,
+      box.bottom + 6 - root.clientHeight, 6 - box.left];
+    const overlaps = new Set();
+    observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) overlaps.add(entry.target);
+        else overlaps.delete(entry.target);
+      }
+      badge.classList.toggle('is-clear', overlaps.size === 0);
+    }, { rootMargin: margin.map(value => Math.round(value) + 'px').join(' ') });
+    for (const control of controls) observer.observe(control);
+  }
+
+  function start() {
+    window.setTimeout(() => {
+      watchArea();
+      window.addEventListener('resize', watchArea);
+    }, 1500);
+  }
+  if (document.readyState === 'complete') start();
+  else window.addEventListener('load', start, { once: true });
+}
+
 function setupCursor() {
   const cursor = select('[data-site-cursor]');
   const label = select('span', cursor);
@@ -542,4 +579,5 @@ setupCursor();
 setupWheelScroll();
 setupPhotoZoom();
 setupVideo();
+setupDeveloperBadge();
 activateMotion(playIntro());

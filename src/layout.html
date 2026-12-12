@@ -20,11 +20,24 @@
     <span class="preloader-mark"></span>
     <strong>{{business.brand}}</strong>
     <div class="preloader-track"><i></i></div>
+    {{include:developer}}
   </div>
   {{include:header}}
   {{content}}
   {{include:footer}}
   {{include:mobile-actions}}
+  <div class="developer-badge" data-developer-badge>
+    <a href="https://t.me/devbymax" target="_blank" rel="noopener noreferrer"
+       aria-label="Разработка сайта · @devbymax в Telegram, откроется в новой вкладке">
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+           stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m5 6-4 4 4 4m10-8 4 4-4 4M12 3 8 17"/>
+      </svg>
+      <span class="developer-label" aria-hidden="true"><span>by</span><span>Разработка сайта ·</span></span>
+      <b>@devbymax</b>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+  </div>
   <div class="site-cursor" data-site-cursor aria-hidden="true"><span></span></div>
 </body>
 </html>
